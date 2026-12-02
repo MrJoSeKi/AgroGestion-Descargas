@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.70",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-Descargas/releases/download/v1.0.70/AgroGestion-v1.0.70.apk",
-  "notes": "Mejoras en la navegación hacia atrás desde Inicio en Android y nuevo diseño simplificado del icono del reloj de Historial de actividad.",
+  "latestVersion": "1.0.79",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-Descargas/releases/download/v1.0.79/AgroGestion-v1.0.79.apk",
+  "notes": "Cambio del nombre del botón «Visor Global» a «Visor SIGPAC».",
   "forceUpdate": false
 }
