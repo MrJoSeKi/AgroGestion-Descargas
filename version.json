@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.79",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-Descargas/releases/download/v1.0.79/AgroGestion-v1.0.79.apk",
-  "notes": "Cambio del nombre del botón «Visor Global» a «Visor SIGPAC».",
+  "latestVersion": "1.0.80",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-Descargas/releases/download/v1.0.80/AgroGestion-v1.0.80.apk",
+  "notes": "El visor SIGPAC global abre el visor completo de cada parcela con todos sus recintos y sus datos.",
   "forceUpdate": false
 }
