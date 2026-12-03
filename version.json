@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.80",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-Descargas/releases/download/v1.0.80/AgroGestion-v1.0.80.apk",
-  "notes": "El visor SIGPAC global abre el visor completo de cada parcela con todos sus recintos y sus datos.",
+  "latestVersion": "1.0.82",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-Descargas/releases/download/v1.0.82/AgroGestion-v1.0.82.apk",
+  "notes": "Nuevo apartado Recursos agrícolas con menús desplegables exclusivos y enlaces de abonado, fitosanidad, meteorología y gestión.",
   "forceUpdate": false
 }
