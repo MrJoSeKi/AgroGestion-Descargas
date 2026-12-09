@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.82",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-Descargas/releases/download/v1.0.82/AgroGestion-v1.0.82.apk",
-  "notes": "Nuevo apartado Recursos agrícolas con menús desplegables exclusivos y enlaces de abonado, fitosanidad, meteorología y gestión.",
+  "latestVersion": "1.0.89",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.89/AgroGestion-v1.0.89.apk",
+  "notes": "Guanito estrena mensajes de inicio variables según la hora, información meteorológica, consejos agrícolas, refranes y expresiones andaluzas.",
   "forceUpdate": false
 }
