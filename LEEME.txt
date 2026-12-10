@@ -1,6 +1,6 @@
-AgroGestión 1.0.2 (versión estable actual)
+AgroGestión 1.0.90 (versión estable actual)
 Identificador Android: es.agrogestion.app
-Tipo: compilación release firmada
-Instalación: abre AgroGestion-v1.0.2.apk en tu dispositivo Android y sigue las indicaciones del sistema.
-Comprobación: consulta SHA256SUMS.txt para verificar la integridad de cada APK.
-Versiones anteriores: AgroGestion-v1.0.0.apk y AgroGestion-v1.0.1.apk se conservan en este repositorio.
+Tipo: compilación release firmada y verificada.
+Novedades: Guanito cambia de mensaje al volver a Inicio y permite pedir otro con «Sorpréndeme». Se mantienen las alertas importantes.
+Descarga: https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.90/AgroGestion-v1.0.90.apk
+Comprobación: consulta SHA256SUMS.txt para verificar la integridad del APK.
