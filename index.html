@@ -3,186 +3,154 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102d20">
-  <meta name="description" content="AgroGestión reúne fincas, maquinaria, almacén, compras, cuentas e informes en una sola aplicación Android. Descarga gratis la versión 1.0.90.">
+  <meta name="theme-color" content="#123c2b">
+  <meta name="description" content="AgroGestión: aplicación Android gratuita para gestionar fincas, cultivos, maquinaria, almacén, compras y cuentas. Conoce a Guanito y descarga la última versión.">
   <link rel="canonical" href="https://mrjoseki.github.io/AgroGestion-Descargas/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="AgroGestión — La gestión del campo, más sencilla">
-  <meta property="og:description" content="Aplicación Android gratuita para gestionar fincas, flota, almacén, compras y cuentas. Guanito ofrece mensajes variables y un botón «Sorpréndeme», manteniendo las alertas importantes.">
+  <meta property="og:title" content="AgroGestión | Tu explotación, más organizada">
+  <meta property="og:description" content="Gestiona tu explotación desde el móvil y conoce a Guanito, el asistente de AgroGestión. Descarga gratuita para Android.">
   <meta property="og:url" content="https://mrjoseki.github.io/AgroGestion-Descargas/">
   <meta property="og:image" content="https://mrjoseki.github.io/AgroGestion-Descargas/og-agrogestion-v2.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="AgroGestión, aplicación Android para la gestión agrícola, con su logotipo oficial.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AgroGestión — La gestión del campo, más sencilla">
-  <meta name="twitter:description" content="Aplicación Android gratuita para gestionar fincas, flota, almacén, compras y cuentas.">
-  <meta name="twitter:image" content="https://mrjoseki.github.io/AgroGestion-Descargas/og-agrogestion-v2.png">
-  <title>AgroGestión — La gestión del campo, más sencilla</title>
-  <link rel="icon" type="image/svg+xml" href="agro-icon.svg"><link rel="apple-touch-icon" href="agro-icon.svg">
+  <title>AgroGestión | Tu explotación, más organizada</title>
+  <link rel="icon" type="image/svg+xml" href="agro-icon.svg">
   <style>
-    :root{--forest:#102d20;--forest2:#183e2b;--leaf:#c7ed8a;--cream:#f4f5ed;--ink:#17251c;--muted:#68766b;--line:#e2e8dc;--white:#fff}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    a{color:inherit}
-    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    header{height:76px;display:flex;align-items:center;justify-content:space-between}
-    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:850;letter-spacing:-.04em;font-size:1.15rem}
-    .brand-mark{width:44px;height:44px;border-radius:13px;display:block;overflow:hidden;flex:0 0 44px;background:transparent}
-    .brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
-    .nav{display:flex;align-items:center;gap:28px;font-size:.9rem;color:#536459}
-    .nav a{text-decoration:none}.nav a:hover{color:var(--forest)}
-    .nav-cta{padding:11px 17px;border-radius:999px;background:var(--forest);color:white!important;font-weight:750}
-    .hero{position:relative;overflow:hidden;border-radius:32px;background:radial-gradient(circle at 84% 18%,rgba(199,237,138,.18),transparent 28%),linear-gradient(125deg,#0b2418,#173e2b 72%,#23543a);color:white;padding:76px 70px;min-height:485px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:30px;box-shadow:0 24px 65px rgba(16,45,32,.16)}
-    .hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid rgba(199,237,138,.12);border-radius:50%;right:-120px;bottom:-275px;box-shadow:0 0 0 45px rgba(199,237,138,.025),0 0 0 90px rgba(199,237,138,.02)}
-    .eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid rgba(199,237,138,.3);border-radius:999px;padding:8px 12px;color:var(--leaf);font-size:.76rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
-    .dot{width:7px;height:7px;background:var(--leaf);border-radius:50%;box-shadow:0 0 12px var(--leaf)}
-    h1{font-size:clamp(2.8rem,5vw,4.7rem);letter-spacing:-.065em;line-height:.99;margin:22px 0 18px;max-width:630px}
-    h1 span{color:var(--leaf)}
-    .hero-copy{color:#d0ddd0;font-size:1.08rem;line-height:1.7;max-width:540px;margin:0}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:999px;padding:15px 21px;font-weight:850;font-size:.94rem;transition:transform .18s,box-shadow .18s}
-    .btn:hover{transform:translateY(-2px)}
-    .btn-primary{background:var(--leaf);color:#17321f;box-shadow:0 9px 22px rgba(0,0,0,.17)}
-    .btn-secondary{border:1px solid rgba(255,255,255,.24);color:white}
-    .hero-note{font-size:.77rem;color:#b7c9b9;margin-top:15px}
-    .device-area{position:relative;min-height:320px;display:grid;place-items:center;z-index:1}
-    .halo{position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(199,237,138,.11);filter:blur(2px)}
-    .phone{position:relative;width:218px;height:355px;border:7px solid #0b1710;border-radius:34px;background:#f2f5ec;box-shadow:0 28px 55px rgba(0,0,0,.36);padding:13px 11px;color:#203627;transform:rotate(5deg)}
-    .phone-notch{width:65px;height:12px;border-radius:0 0 10px 10px;background:#0b1710;margin:-13px auto 15px}
-    .screen-head{background:linear-gradient(120deg,#16462e,#28734a);border-radius:17px;padding:17px 12px;color:white}
-    .screen-head small{font-size:8px;letter-spacing:.16em;color:#c8e8bb;font-weight:800}
-    .screen-head strong{display:block;font-size:18px;margin-top:8px;letter-spacing:-.04em}
-    .screen-head span{font-size:8px;color:#d3e4d0}
-    .screen-title{font-size:10px;font-weight:850;margin:16px 3px 8px}
-    .screen-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
-    .screen-card{background:white;border:1px solid #e4e9df;border-radius:11px;padding:10px 7px;min-height:67px}
-    .screen-card i{font-style:normal;font-size:17px}
-    .screen-card b{display:block;font-size:9px;margin-top:5px}
-    .screen-card small{font-size:7px;color:#829084}
-    .screen-bottom{margin-top:10px;background:#e1efd5;border-radius:10px;padding:9px;font-size:8px;font-weight:800;color:#31563b}
-    .float-chip{position:absolute;background:white;color:#24432d;border-radius:14px;padding:12px 15px;box-shadow:0 12px 30px rgba(0,0,0,.18);font-size:.78rem;font-weight:850}
-    .float-chip small{display:block;color:#7b887e;font-size:.66rem;font-weight:600;margin-top:3px}
-    .chip-one{top:31px;right:-1px;transform:rotate(4deg)}.chip-two{bottom:29px;left:-8px;transform:rotate(-5deg)}
-    .section{padding:88px 0}
-    .section-kicker{color:#638047;font-size:.75rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
-    h2{font-size:clamp(2rem,3.5vw,3rem);letter-spacing:-.055em;line-height:1.06;margin:13px 0 14px}
-    .section-intro{color:var(--muted);line-height:1.7;max-width:610px;margin:0}
-    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-    .feature{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;min-height:190px;box-shadow:0 8px 25px rgba(29,55,35,.035)}
-    .feature-icon{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:#edf5e5;font-size:1.35rem}
-    .feature h3{font-size:1.05rem;margin:17px 0 7px;letter-spacing:-.025em}
-    .feature p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.6}
-    .band{background:#e8eddf;border-top:1px solid #dfe6d8;border-bottom:1px solid #dfe6d8;padding:44px 0}
-    .band-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}
-    .band h2{font-size:1.7rem;margin:0 0 7px}.band p{margin:0;color:#647367;line-height:1.6}
-    .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:23px;margin-top:30px}
-    .step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:21px;min-width:0}.step-num{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--leaf);font-weight:900}
-    .step h3{font-size:.98rem;margin:1px 0 7px}.step p{font-size:.87rem;color:var(--muted);line-height:1.65;margin:0}
-    .install-note{margin-top:24px;padding:19px 21px;border-radius:18px;background:#fff8e8;border:1px solid #f0dfb5;color:#594a2d;font-size:.88rem;line-height:1.65}
-    .install-note strong{color:#3e321e}.install-note a{font-weight:800;color:#315f3b;text-underline-offset:3px}
-    .download-panel{background:var(--forest);color:white;border-radius:28px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-    .download-panel h2{margin:0 0 9px;font-size:2.2rem}.download-panel p{color:#c5d3c6;margin:0;line-height:1.6}
-    .download-panel .btn{white-space:nowrap}
-    footer{padding:30px 0 42px;color:#758176;font-size:.8rem}
-    .footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid var(--line);padding-top:24px}
-    .footer-brand{font-weight:850;color:var(--forest)}
-    @media(max-width:800px){.hero{padding:52px 35px;grid-template-columns:1fr;gap:4px}.device-area{min-height:340px}.features{grid-template-columns:repeat(2,1fr)}.band-inner,.download-panel{align-items:flex-start;flex-direction:column}.steps{grid-template-columns:1fr}.section{padding:65px 0}}
-    @media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}header{height:68px}.nav a:not(.nav-cta){display:none}.hero{padding:38px 23px 28px;border-radius:24px;min-height:auto}h1{font-size:3.1rem}.hero-copy{font-size:.98rem}.device-area{min-height:335px}.phone{transform:scale(.92) rotate(5deg)}.chip-one{right:-5px}.chip-two{left:-3px}.features{grid-template-columns:1fr}.feature{min-height:0}.band{padding:34px 0}.download-panel{padding:30px 23px;border-radius:23px}.download-panel h2{font-size:1.8rem}.footer-inner{align-items:flex-start;flex-direction:column}}
+    :root{--forest:#123c2b;--forest2:#1d5639;--leaf:#c9ef83;--cream:#f6f8f2;--ink:#17271e;--muted:#66756a;--line:#e2e9df;--white:#fff;--gold:#e9b957;--shadow:0 18px 55px rgba(20,54,34,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topline{background:#0d2e20;color:#dce9d9;font-size:.78rem;text-align:center;padding:9px 14px}.topline strong{color:var(--leaf)}
+    header{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:900;letter-spacing:-.045em;font-size:1.16rem}.brand img{width:43px;height:43px;object-fit:contain}.nav{display:flex;align-items:center;gap:25px;font-size:.9rem;color:#536458}.nav a{text-decoration:none}.nav a:hover{color:var(--forest)}.nav-cta{padding:11px 17px;border-radius:999px;background:var(--forest);color:#fff!important;font-weight:800}
+    .hero{position:relative;overflow:hidden;border-radius:32px;background:radial-gradient(circle at 79% 23%,rgba(201,239,131,.2),transparent 25%),linear-gradient(125deg,#0d2e20,#174832 68%,#286341);color:#fff;padding:76px 70px;min-height:500px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:34px;box-shadow:0 28px 75px rgba(18,60,43,.17)}
+    .hero:before{content:"";position:absolute;width:570px;height:570px;border:1px solid rgba(201,239,131,.12);border-radius:50%;right:-210px;bottom:-390px;box-shadow:0 0 0 48px rgba(201,239,131,.025),0 0 0 100px rgba(201,239,131,.018)}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(201,239,131,.34);border-radius:999px;padding:8px 13px;color:var(--leaf);font-size:.74rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--leaf);border-radius:50%;box-shadow:0 0 12px var(--leaf)}
+    h1{font-size:clamp(2.8rem,5.3vw,5rem);letter-spacing:-.07em;line-height:.98;margin:23px 0 19px;max-width:660px}h1 span{color:var(--leaf)}.hero-copy{color:#d2e1d4;font-size:1.08rem;line-height:1.75;max-width:550px;margin:0}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:999px;padding:15px 21px;font-weight:850;font-size:.93rem;transition:transform .18s,box-shadow .18s;border:0;cursor:pointer}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--leaf);color:#173321;box-shadow:0 9px 24px rgba(0,0,0,.18)}.btn-outline{border:1px solid rgba(255,255,255,.28);color:white}.hero-note{font-size:.78rem;color:#b9cbbd;margin-top:15px}
+    .hero-art{position:relative;min-height:350px;display:grid;place-items:center;z-index:1}.orbit{position:absolute;width:330px;height:330px;border-radius:50%;background:rgba(201,239,131,.1);border:1px solid rgba(201,239,131,.13)}.phone{position:relative;width:230px;height:374px;border:7px solid #091a11;border-radius:35px;background:#f3f6ed;box-shadow:0 30px 60px rgba(0,0,0,.4);padding:13px 11px;color:#203729;transform:rotate(4deg)}.notch{width:68px;height:12px;border-radius:0 0 10px 10px;background:#091a11;margin:-13px auto 15px}.apphead{background:linear-gradient(120deg,#16472f,#2c7950);border-radius:17px;padding:17px 12px;color:#fff}.apphead small{font-size:8px;letter-spacing:.16em;color:#d2e9c2;font-weight:900}.apphead strong{display:block;font-size:19px;line-height:1.05;margin:8px 0 5px;letter-spacing:-.04em}.apphead span{font-size:8px;color:#d7e8d5}.app-label{font-size:10px;font-weight:900;margin:15px 3px 8px}.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.app-tile{background:white;border:1px solid #e3e9df;border-radius:11px;padding:10px 7px;min-height:68px}.app-tile i{font-style:normal;font-size:17px}.app-tile b{display:block;font-size:9px;margin-top:4px}.app-tile small{font-size:7px;color:#829084}.app-greeting{margin-top:9px;background:#e4f0d9;border-radius:11px;padding:9px;font-size:8px;font-weight:800;color:#315b3b}.float{position:absolute;background:white;color:#254631;border-radius:15px;padding:12px 15px;box-shadow:0 12px 30px rgba(0,0,0,.2);font-size:.78rem;font-weight:850}.float small{display:block;color:#7a887d;font-size:.66rem;font-weight:600;margin-top:3px}.float-a{top:29px;right:-5px;transform:rotate(4deg)}.float-b{bottom:26px;left:-9px;transform:rotate(-5deg)}
+    .proof{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:25px 0 0;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}.proof div{background:#fff;padding:18px 20px;text-align:center}.proof strong{display:block;color:var(--forest);font-size:1rem}.proof span{display:block;color:var(--muted);font-size:.78rem;margin-top:4px}
+    .section{padding:88px 0}.kicker{color:#628246;font-size:.74rem;font-weight:900;letter-spacing:.15em;text-transform:uppercase}.section h2{font-size:clamp(2rem,3.8vw,3.2rem);letter-spacing:-.06em;line-height:1.04;margin:13px 0 14px}.intro{color:var(--muted);line-height:1.75;max-width:680px;margin:0}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.feature{background:#fff;border:1px solid var(--line);border-radius:22px;padding:25px;min-height:205px;box-shadow:0 8px 25px rgba(29,55,35,.035)}.feature-icon{width:47px;height:47px;border-radius:15px;display:grid;place-items:center;background:#edf5e5;font-size:1.35rem}.feature h3{font-size:1.04rem;margin:17px 0 8px;letter-spacing:-.025em}.feature p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.65}
+    .guanito{display:grid;grid-template-columns:.82fr 1.18fr;gap:35px;align-items:center;background:#eaf1e3;border:1px solid #dce8d4;border-radius:30px;padding:42px;margin-top:15px}.mascot{min-height:260px;display:grid;place-items:center;position:relative}.mascot-circle{width:220px;height:220px;border-radius:50%;background:linear-gradient(145deg,#d9efb8,#b8d990);display:grid;place-items:center;font-size:8rem;box-shadow:inset 0 0 0 12px rgba(255,255,255,.35)}.speech{position:absolute;right:0;top:17px;background:#fff;border-radius:16px;padding:12px 15px;font-size:.8rem;font-weight:800;color:#31523a;box-shadow:var(--shadow);transform:rotate(3deg)}.guanito h2{margin-top:12px}.guanito p{color:#5d6e60;line-height:1.75}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{border:1px solid #d0dfc7;background:#f8fbf5;border-radius:999px;padding:8px 11px;color:#34543a;font-size:.78rem;font-weight:750}
+    .band{background:#e8eee2;border-block:1px solid #dfe7d9;padding:48px 0}.band-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}.band h2{font-size:1.8rem;letter-spacing:-.05em;margin:0 0 7px}.band p{margin:0;color:#647367;line-height:1.65}
+    .install{background:#fff;border:1px solid var(--line);border-radius:28px;padding:34px;margin-top:30px;box-shadow:var(--shadow)}.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:25px}.step{display:flex;gap:14px;align-items:flex-start;background:#fbfcf9;border:1px solid #e8eee5;border-radius:17px;padding:19px;min-width:0}.num{flex:0 0 37px;height:37px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--leaf);font-weight:900}.step h3{font-size:.97rem;margin:1px 0 7px}.step p{font-size:.86rem;color:var(--muted);line-height:1.68;margin:0}.step strong{color:#314d37}
+    .permission{margin-top:20px;background:#f3f7ed;border:1px solid #dce8d4;border-radius:18px;padding:21px}.permission h3{margin:0 0 8px;font-size:1rem}.permission p,.permission li{color:#5c6c5e;font-size:.87rem;line-height:1.7}.permission p{margin:0 0 9px}.permission ol{margin:8px 0 0;padding-left:22px}.permission strong{color:#284b31}.security{margin-top:16px;padding:18px 20px;border-radius:16px;background:#fff8e9;border:1px solid #f0dfb8;color:#645333;font-size:.86rem;line-height:1.7}.security strong{color:#49391e}.security a{font-weight:800;color:#315f3b;text-underline-offset:3px}.mini-link{color:#315f3b;font-weight:800;text-underline-offset:3px}
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}.faq details{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px 20px}.faq summary{font-weight:850;cursor:pointer;line-height:1.45}.faq p{color:var(--muted);font-size:.88rem;line-height:1.7;margin:12px 0 0}
+    .download{background:linear-gradient(125deg,#0d2e20,#1b5035);color:white;border-radius:28px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:20px}.download h2{font-size:2.2rem;letter-spacing:-.06em;margin:8px 0}.download p{color:#c6d6c8;margin:0;line-height:1.65}.download .kicker{color:var(--leaf)}.download .btn{white-space:nowrap}.version-note{font-size:.76rem;color:#b7c9b9;margin-top:10px}
+    footer{padding:32px 0 42px;color:#758176;font-size:.8rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid var(--line);padding-top:24px}.footer-brand{font-weight:900;color:var(--forest);font-size:.95rem}.footer-links{display:flex;flex-wrap:wrap;gap:17px}.footer-links a{text-decoration:none}.footer-links a:hover{text-decoration:underline}
+    @media(max-width:850px){.hero{padding:56px 38px;grid-template-columns:1fr;gap:5px}.hero-art{min-height:355px}.feature-grid{grid-template-columns:repeat(2,1fr)}.guanito{grid-template-columns:1fr;gap:5px}.mascot{min-height:230px}.mascot-circle{width:185px;height:185px;font-size:6.5rem}.band-inner,.download{align-items:flex-start;flex-direction:column}.section{padding:68px 0}}
+    @media(max-width:580px){.wrap{width:min(100% - 28px,1160px)}.topline{font-size:.7rem}.nav{gap:0}.nav a:not(.nav-cta){display:none}header{height:68px}.hero{padding:39px 23px 27px;border-radius:24px;min-height:auto}h1{font-size:3.15rem}.hero-copy{font-size:.98rem}.hero-art{min-height:335px}.phone{transform:scale(.9) rotate(4deg)}.float-a{right:-5px}.float-b{left:-3px}.proof{grid-template-columns:1fr 1fr}.proof div{padding:15px 9px}.feature-grid,.steps,.faq{grid-template-columns:1fr}.feature{min-height:0}.section{padding:62px 0}.guanito{padding:24px 19px;border-radius:23px}.mascot{min-height:215px}.speech{right:-3px}.install{padding:22px 16px}.band{padding:35px 0}.download{padding:30px 23px;border-radius:23px}.download h2{font-size:1.9rem}.footer-inner{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
 </head>
 <body>
+  <div class="topline">🌱 <strong>AgroGestión 1.0.90</strong> · Aplicación gratuita para Android · <a href="#descarga">Descargar la última versión</a></div>
   <div class="wrap">
     <header>
-      <a class="brand" href="#" aria-label="AgroGestión, inicio">
-        <span class="brand-mark"><img src="agro-icon.svg" alt="Logotipo de AgroGestión"></span>
-        <span>AgroGestión</span>
-      </a>
-      <nav class="nav"><a href="#funciones">Funciones</a><a href="#instalacion">Instalación</a><a class="nav-cta" href="#descarga">Descargar gratis</a></nav>
+      <a class="brand" href="#" aria-label="AgroGestión, inicio"><img src="agro-icon.svg" alt=""><span>AgroGestión</span></a>
+      <nav class="nav" aria-label="Navegación principal"><a href="#funciones">Funciones</a><a href="#guanito">Guanito</a><a href="#instalacion">Cómo instalar</a><a class="nav-cta" href="#descarga">Descargar gratis</a></nav>
     </header>
-
     <main>
       <section class="hero">
         <div>
-          <div class="eyebrow"><span class="dot"></span> Versión 1.0.90 · Android</div>
-          <h1>La gestión del campo, <span>más sencilla.</span></h1>
-          <p class="hero-copy">Fincas, maquinaria, almacén, compras y cuentas. Todo organizado en una sola aplicación para tener tu explotación siempre a mano.</p>
+          <div class="eyebrow"><span class="dot"></span> Tu explotación, siempre a mano</div>
+          <h1>El campo tiene mucho trabajo. <span>Organizarlo no debería.</span></h1>
+          <p class="hero-copy">Fincas, cultivos, maquinaria, almacén, compras y cuentas en una sola aplicación. AgroGestión te ayuda a tener la información de tu explotación ordenada y disponible desde el móvil.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.90/AgroGestion-v1.0.90.apk" download>
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Descargar para Android
-            </a>
-            <a class="btn btn-secondary" href="#funciones">Conocer funciones</a>
+            <a class="btn btn-primary download-link" href="https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.90/AgroGestion-v1.0.90.apk"><span aria-hidden="true">↓</span> Descargar para Android</a>
+            <a class="btn btn-outline" href="#funciones">Descubrir la aplicación</a>
           </div>
-          <p class="hero-note">Descarga gratuita · APK firmado · Versión estable 1.0.90</p>
+          <p class="hero-note">Gratis · Android · Archivo APK firmado · No requiere Google Play</p>
         </div>
-        <div class="device-area" aria-label="Vista ilustrativa de la aplicación">
-          <div class="halo"></div>
-          <div class="phone">
-            <div class="phone-notch"></div>
-            <div class="screen-head"><small>AGROGESTIÓN</small><strong>Tu explotación,<br>en orden.</strong><span>Resumen de actividad</span></div>
-            <div class="screen-title">Accesos principales</div>
-            <div class="screen-grid">
-              <div class="screen-card"><i>🌱</i><b>Fincas</b><small>Parcelas y SIGPAC</small></div>
-              <div class="screen-card"><i>🚜</i><b>Flota</b><small>Maquinaria</small></div>
-              <div class="screen-card"><i>📦</i><b>Almacén</b><small>Inventario</small></div>
-              <div class="screen-card"><i>🧾</i><b>Compras</b><small>Registros</small></div>
-            </div>
-            <div class="screen-bottom">Todo lo importante, a mano</div>
-          </div>
-          <div class="float-chip chip-one">🌿 Organización<small>Una visión más clara</small></div>
-          <div class="float-chip chip-two">📍 Tus fincas<small>Acceso al visor SIGPAC</small></div>
+        <div class="hero-art" aria-label="Ilustración de una pantalla de AgroGestión">
+          <div class="orbit"></div><div class="phone"><div class="notch"></div><div class="apphead"><small>AGROGESTIÓN</small><strong>Buenos días,<br>¡vamos al campo!</strong><span>Resumen de tu explotación</span></div><div class="app-label">Tu día, de un vistazo</div><div class="app-grid"><div class="app-tile"><i>🌱</i><b>Fincas</b><small>Parcelas y cultivos</small></div><div class="app-tile"><i>🚜</i><b>Maquinaria</b><small>Tu flota</small></div><div class="app-tile"><i>📦</i><b>Almacén</b><small>Productos y stock</small></div><div class="app-tile"><i>🧾</i><b>Compras</b><small>Proveedores</small></div></div><div class="app-greeting">🧑‍🌾 Guanito tiene algo que contarte</div></div>
+          <div class="float float-a">🌤️ Tu jornada<small>Información y avisos</small></div><div class="float float-b">📍 Tus parcelas<small>Fincas y SIGPAC</small></div>
         </div>
       </section>
+      <div class="proof" aria-label="Características principales"><div><strong>100 % gratuita</strong><span>Descarga sin coste</span></div><div><strong>Para Android</strong><span>Instalación mediante APK</span></div><div><strong>Tu espacio</strong><span>Cuenta y datos personales</span></div><div><strong>En evolución</strong><span>Mejoras continuas</span></div></div>
 
       <section class="section" id="funciones">
-        <div class="section-kicker">Una herramienta para el día a día</div>
-        <h2>Todo lo que necesitas,<br>en un mismo lugar.</h2>
-        <p class="section-intro">AgroGestión reúne las áreas principales de tu explotación para que puedas consultar y gestionar la información desde tu móvil.</p>
-        <div class="features">
-          <article class="feature"><div class="feature-icon">🌱</div><h3>Fincas y SIGPAC</h3><p>Organiza tus fincas y accede al visor SIGPAC desde cada ficha.</p></article>
-          <article class="feature"><div class="feature-icon">🚜</div><h3>Flota y maquinaria</h3><p>Ten localizados tus vehículos, sus características y fotografías.</p></article>
-          <article class="feature"><div class="feature-icon">📦</div><h3>Almacén e inventario</h3><p>Consulta y organiza los artículos y recursos de tu explotación.</p></article>
-          <article class="feature"><div class="feature-icon">🧾</div><h3>Compras</h3><p>Registra y consulta las compras de forma ordenada.</p></article>
-          <article class="feature"><div class="feature-icon">💶</div><h3>Cuentas e informes</h3><p>Revisa la información económica y consulta tus informes.</p></article>
-          <article class="feature"><div class="feature-icon">☁️</div><h3>Tu cuenta</h3><p>Accede con correo y contraseña o con tu cuenta de Google.</p></article>
+        <div class="kicker">Una aplicación hecha para el trabajo real</div>
+        <h2>De la finca al almacén.<br>Todo más organizado.</h2>
+        <p class="intro">AgroGestión reúne las tareas habituales de una explotación agrícola para que no tengas que ir saltando entre notas, papeles y aplicaciones distintas.</p>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon">🌾</div><h3>Fincas, parcelas y cultivos</h3><p>Organiza tus fincas y parcelas, consulta su información y accede a los visores de mapas y SIGPAC. Lleva el seguimiento de cultivos, cosechas, labores y necesidades.</p></article>
+          <article class="feature"><div class="feature-icon">🚜</div><h3>Maquinaria y flota</h3><p>Registra tus máquinas y vehículos, consulta sus fichas y controla la información de mantenimiento y revisiones.</p></article>
+          <article class="feature"><div class="feature-icon">📦</div><h3>Almacén y productos</h3><p>Organiza productos y existencias, consulta unidades y recibe avisos cuando el stock necesita atención.</p></article>
+          <article class="feature"><div class="feature-icon">🛒</div><h3>Proveedores y compras</h3><p>Ten tus proveedores y compras agrupados para localizar operaciones y mantener el historial más ordenado.</p></article>
+          <article class="feature"><div class="feature-icon">💶</div><h3>Cuentas y gestión</h3><p>Centraliza la información económica y consulta los movimientos de tu explotación desde el móvil.</p></article>
+          <article class="feature"><div class="feature-icon">🌦️</div><h3>Inicio, tiempo y avisos</h3><p>Consulta un resumen de actividad, información meteorológica y avisos útiles para organizar el trabajo diario.</p></article>
+          <article class="feature"><div class="feature-icon">📝</div><h3>Cuaderno y labores</h3><p>Registra trabajos y actuaciones para tener mejor control de lo que se hace en tus fincas.</p></article>
+          <article class="feature"><div class="feature-icon">🔐</div><h3>Tu cuenta y tu espacio</h3><p>Accede con correo y contraseña o con Google. La información de cada usuario se mantiene separada en su propio espacio.</p></article>
+          <article class="feature"><div class="feature-icon">🔄</div><h3>Actualizaciones</h3><p>AgroGestión comprueba si hay nuevas versiones y permite buscar actualizaciones desde los ajustes de la aplicación.</p></article>
         </div>
       </section>
 
-      <section class="band">
-        <div class="wrap band-inner">
-          <div><h2>Diseñada para llevarla contigo.</h2><p>Consulta la información de tu explotación directamente desde tu dispositivo Android.</p></div>
-          <a class="btn" style="background:#173d29;color:#fff" href="#descarga">Descargar AgroGestión <span aria-hidden="true">→</span></a>
+      <section class="section" id="guanito" style="padding-top:10px">
+        <div class="guanito">
+          <div class="mascot"><div class="mascot-circle" aria-hidden="true">🧑‍🌾</div><div class="speech">¡Ea, máquina! 👋</div></div>
+          <div><div class="kicker">Tu compañero de faena</div><h2>Este es Guanito.<br>Y viene con arte.</h2><p>Guanito es el asistente de AgroGestión. Puedes hablar con él por chat y utilizar las funciones de voz disponibles. Te ayuda con dudas, consejos agrícolas y consultas relacionadas con la información que la aplicación tiene disponible.</p><p>También le hemos dado un toque andaluz: refranes, humor, consejos para el campo y mensajes que cambian según el momento. En Inicio puedes pulsar <strong>«Sorpréndeme»</strong> para que te suelte otra ocurrencia. Los avisos importantes siguen teniendo prioridad.</p><div class="tags"><span class="tag">💬 Chat</span><span class="tag">🎙️ Funciones de voz</span><span class="tag">🌱 Consejos agrícolas</span><span class="tag">😂 Toque andaluz</span><span class="tag">📋 Contexto de tu explotación</span></div><p style="font-size:.8rem;margin-top:17px">Guanito es una función en evolución. Sus respuestas requieren conexión a Internet y pueden estar sujetas a límites de disponibilidad; contrasta siempre las decisiones técnicas importantes con la etiqueta del producto y fuentes oficiales.</p></div>
         </div>
       </section>
+
+      <section class="band"><div class="wrap band-inner"><div><h2>Más tiempo para el campo. Menos lío con los datos.</h2><p>Una herramienta práctica, pensada para consultar y organizar la explotación desde Android.</p></div><a class="btn" style="background:#173d29;color:#fff" href="#descarga">Quiero descargarla <span aria-hidden="true">→</span></a></div></section>
 
       <section class="section" id="instalacion">
-        <div class="section-kicker">Instalación paso a paso</div>
-        <h2>Instala AgroGestión en Android.</h2>
-        <p class="section-intro">La instalación se realiza mediante un archivo APK descargado desde esta página oficial. Android puede mostrar avisos de seguridad porque la aplicación se instala fuera de Google Play.</p>
-        <div class="steps">
-          <div class="step"><span class="step-num">1</span><div><h3>Descarga el APK</h3><p>Pulsa «Descargar para Android» y espera a que termine la descarga de <strong>AgroGestion-v1.0.90.apk</strong>.</p></div></div>
-          <div class="step"><span class="step-num">2</span><div><h3>Permite esta fuente</h3><p>Abre el APK desde el navegador o desde «Mis archivos». Si Android lo solicita, pulsa «Ajustes» y activa <strong>«Permitir desde esta fuente»</strong> para esa aplicación (por ejemplo, Chrome o Mis archivos). Vuelve atrás para continuar con la instalación. No hace falta permitir instalaciones desde todas las aplicaciones.</p></div></div>
-          <div class="step"><span class="step-num">3</span><div><h3>Confirma los avisos de Android</h3><p>Al instalar una aplicación descargada fuera de Google Play, Android puede mostrar una pantalla de confirmación y Google Play Protect puede ofrecer analizarla. Es una comprobación habitual para instalaciones externas. Deja que se realice el análisis y sigue las indicaciones que aparezcan en pantalla para volver al instalador.</p></div></div>
-          <div class="step"><span class="step-num">4</span><div><h3>Termina la instalación</h3><p>Pulsa «Instalar» y, cuando finalice, abre AgroGestión. Ya podrás iniciar sesión o crear tu cuenta.</p></div></div>
+        <div class="kicker">Importante · Lee esto antes de instalar</div>
+        <h2>¿Es la primera vez que instalas un APK?</h2>
+        <p class="intro">No te preocupes. Es normal que Android pida autorización para instalar una aplicación descargada desde una página web. <strong>No tienes que activar una opción general de «orígenes desconocidos» para todo el teléfono</strong>: basta con autorizar la aplicación concreta desde la que abrirás el archivo, como Chrome o Mis archivos.</p>
+        <div class="install">
+          <div class="steps">
+            <article class="step"><span class="num">1</span><div><h3>Descarga AgroGestión</h3><p>Pulsa cualquiera de los botones de descarga y espera a que termine el archivo APK. Si no se abre automáticamente, busca la descarga en las notificaciones o en la carpeta <strong>Descargas</strong>.</p></div></article>
+            <article class="step"><span class="num">2</span><div><h3>Abre el archivo descargado</h3><p>Pulsa el archivo <strong>AgroGestion-v1.0.90.apk</strong>. Puedes abrirlo desde Chrome, desde la notificación de descarga o desde la aplicación «Mis archivos» de tu móvil.</p></div></article>
+            <article class="step"><span class="num">3</span><div><h3>Autoriza solo esa aplicación</h3><p>Si aparece el aviso «Por seguridad, tu teléfono no tiene permiso para instalar aplicaciones desconocidas desde esta fuente», pulsa <strong>Ajustes</strong> y activa <strong>Permitir desde esta fuente</strong>. Vuelve atrás para continuar.</p></div></article>
+            <article class="step"><span class="num">4</span><div><h3>Instala y abre la aplicación</h3><p>Revisa el aviso de instalación y pulsa <strong>Instalar</strong>. Cuando termine, abre AgroGestión e inicia sesión o crea tu cuenta para empezar.</p></div></article>
+          </div>
+          <div class="permission">
+            <h3>📱 ¿Dónde está «Permitir desde esta fuente»?</h3>
+            <p>La ruta puede variar según la marca y la versión de Android. En muchos móviles puedes abrir <strong>Ajustes</strong> y escribir <strong>«Instalar apps desconocidas»</strong> en el buscador de ajustes.</p>
+            <ol>
+              <li><strong>Samsung Galaxy:</strong> Ajustes → Seguridad y privacidad → Más ajustes de seguridad → Instalar apps desconocidas.</li>
+              <li><strong>Otros Android:</strong> Ajustes → Aplicaciones (o Apps) → Acceso especial de aplicaciones → Instalar apps desconocidas. En algunos modelos está dentro de Seguridad o Privacidad.</li>
+              <li>Selecciona la aplicación que has usado para abrir el APK: <strong>Chrome</strong> si lo has abierto desde el navegador o <strong>Mis archivos / Archivos</strong> si lo has abierto desde el gestor de archivos.</li>
+              <li>Activa <strong>Permitir desde esta fuente</strong>, vuelve al instalador y termina la instalación.</li>
+            </ol>
+          </div>
+          <div class="security"><strong>🔒 Tu seguridad importa.</strong> Este permiso es específico para la aplicación elegida; no significa que hayas abierto todas las instalaciones del teléfono. Puedes desactivarlo de nuevo después de instalar. No hace falta desactivar Google Play Protect: permite que realice su análisis y sigue las indicaciones que Android muestre. Descarga siempre el APK desde esta web oficial y no desde enlaces desconocidos. <a href="https://support.google.com/googleplay/answer/2812853?hl=es" target="_blank" rel="noopener noreferrer">Información oficial sobre Google Play Protect</a>.</div>
         </div>
-        <div class="install-note"><strong>Nota:</strong> no necesitas desactivar Google Play Protect para instalar AgroGestión; mantenlo activado durante el proceso. El permiso «Permitir desde esta fuente» solo autoriza al navegador o gestor de archivos que estés utilizando a iniciar la instalación. Después de instalar, puedes volver a Ajustes y retirar ese permiso si no lo necesitas para otras instalaciones. Los nombres y pantallas pueden variar según la versión de Android y el fabricante. <a href="https://support.google.com/googleplay/answer/2812853?hl=es" target="_blank" rel="noopener">Más información sobre Google Play Protect</a>.</div>
       </section>
 
-      <section class="wrap" id="descarga">
-        <div class="download-panel">
-          <div><div class="section-kicker" style="color:#c7ed8a">AgroGestión 1.0.90</div><h2>Empieza hoy mismo.</h2><p>Descarga gratuita para Android. El instalador corresponde a la versión estable 1.0.90.</p></div>
-          <a class="btn btn-primary" href="https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.90/AgroGestion-v1.0.90.apk" download>↓&nbsp; Descargar APK</a>
+      <section class="section" id="preguntas" style="padding-top:0">
+        <div class="kicker">Resolvemos tus dudas</div><h2>Preguntas frecuentes.</h2>
+        <div class="faq">
+          <details><summary>¿Por qué mi móvil bloquea la instalación?</summary><p>Porque el APK se descarga desde una web y no desde Google Play. Android protege el dispositivo y pide que autorices la fuente desde la que se instala. Sigue los pasos de esta página; no necesitas habilitar instalaciones para todas las aplicaciones.</p></details>
+          <details><summary>¿Tengo que desactivar Play Protect?</summary><p>No. Mantén Google Play Protect activado y deja que analice el archivo. Si aparece una advertencia, lee el mensaje y comprueba que has descargado el APK desde la web oficial de AgroGestión.</p></details>
+          <details><summary>¿Es necesario activar «orígenes desconocidos» en todo el móvil?</summary><p>No. En las versiones actuales de Android el permiso suele ser individual para cada fuente. Autoriza únicamente Chrome o la aplicación de archivos que uses para abrir el APK. Después puedes retirar ese permiso.</p></details>
+          <details><summary>¿Cómo actualizo si ya tengo AgroGestión instalada?</summary><p>Descarga la versión nueva desde esta página y abre el APK. Android ofrecerá actualizar la aplicación si la versión instalada procede del mismo paquete y firma oficial. También puedes comprobar nuevas versiones desde los ajustes de AgroGestión.</p></details>
+          <details><summary>¿AgroGestión es gratuita?</summary><p>Sí. La descarga de la aplicación desde esta página es gratuita. Algunas funciones conectadas, como el asistente Guanito, necesitan Internet y pueden estar sujetas a límites de disponibilidad.</p></details>
+          <details><summary>¿Está disponible para iPhone?</summary><p>Actualmente esta descarga está preparada para dispositivos Android. No descargues el APK en un iPhone: iOS no puede instalar archivos APK.</p></details>
         </div>
+      </section>
+
+      <section class="section" id="descarga" style="padding-top:0">
+        <div class="download">
+          <div><div class="kicker">La versión estable más reciente</div><h2>¿Nos vamos al campo?</h2><p>Descarga AgroGestión para Android y empieza a organizar tu explotación desde el móvil.</p><div class="version-note">Versión <span id="version-number">1.0.90</span> · Descarga gratuita · APK firmado</div></div>
+          <a class="btn btn-primary download-link" id="main-download" href="https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.90/AgroGestion-v1.0.90.apk">↓&nbsp; Descargar APK</a>
+        </div>
+        <p style="text-align:center;color:#718075;font-size:.78rem;margin:14px 0 0">¿Quieres comprobar la integridad del archivo? <a class="mini-link" href="SHA256SUMS.txt">Consulta el SHA-256</a> · <a class="mini-link" href="https://github.com/MrJoSeKi/AgroGestion-v2/releases" target="_blank" rel="noopener noreferrer">Historial de versiones</a></p>
       </section>
     </main>
-
-    <footer>
-      <div class="footer-inner"><div><div class="footer-brand">AgroGestión</div><div>La gestión del campo, más sencilla.</div></div><div>Versión 1.0.90 · Android · Distribución gratuita</div></div>
-    </footer>
+    <footer><div class="footer-inner"><div><div class="footer-brand">AgroGestión</div><div>La gestión del campo, más sencilla.</div><div style="margin-top:5px">Aplicación Android · Distribución gratuita</div></div><div class="footer-links"><a href="#funciones">Funciones</a><a href="#guanito">Guanito</a><a href="#instalacion">Instalación</a><a href="#preguntas">Preguntas frecuentes</a><a href="version.json">Información de versión</a></div></div></footer>
   </div>
+  <script>
+    (async function(){
+      try{
+        const response=await fetch("version.json",{cache:"no-store"});
+        if(!response.ok) return;
+        const data=await response.json();
+        if(!data.latestVersion||!data.downloadUrl) return;
+        document.getElementById("version-number").textContent=data.latestVersion;
+        document.querySelectorAll(".download-link").forEach(link=>link.href=data.downloadUrl);
+        document.querySelector(".topline").innerHTML='🌱 <strong>AgroGestión '+data.latestVersion+'</strong> · Aplicación gratuita para Android · <a href="#descarga">Descargar la última versión</a>';
+        document.querySelector(".hero-note").textContent="Gratis · Android · APK firmado · Versión estable "+data.latestVersion;
+      }catch(error){/* La web conserva los enlaces y la versión de respaldo si no hay conexión. */}
+    })();
+  </script>
 </body>
 </html>
