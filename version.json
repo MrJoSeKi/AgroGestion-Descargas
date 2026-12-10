@@ -1,6 +1,6 @@
 {
   "latestVersion": "1.0.90",
   "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.90/AgroGestion-v1.0.90.apk",
-  "notes": "Guanito cambia de mensaje al volver a Inicio y permite pedir otro con «Sorpréndeme». Los mensajes meteorológicos rutinarios dejan paso a refranes, humor y consejos agrícolas; las alertas importantes siguen teniendo prioridad.",
+  "notes": "Mejoras de Guanito y mayor contraste en el balance total de Inicio: el saldo positivo se muestra en verde más visible y el saldo cero en negro. Se conserva el rojo para saldos negativos.",
   "forceUpdate": false
 }
