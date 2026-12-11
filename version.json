@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.91",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.91/AgroGestion-v1.0.91.apk",
-  "notes": "Guanito da prioridad a las alertas importantes de la aplicación; el tiempo pasa a ser secundario y se puede cambiar con «Sorpréndeme». Incluye confirmación para sustituir alertas, botón para recuperarlas y una biblioteca ampliada de refranes, chistes y consejos del campo. También mejora el contraste del balance total en Inicio.",
+  "latestVersion": "1.0.92",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.92/AgroGestion-v1.0.92.apk",
+  "notes": "Guanito carga refranes, chistes y consejos agrícolas desde un archivo remoto, sin necesitar una actualización de la aplicación para cambiar esos textos. Las animaciones se descargan bajo demanda y se guardan en el dispositivo para reducir el tamaño inicial de la APK. Se mantienen ilustraciones ligeras de respaldo para que Guanito siga apareciendo sin conexión.",
   "forceUpdate": false
 }
