@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.90",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.90/AgroGestion-v1.0.90.apk",
-  "notes": "Mejoras de Guanito y mayor contraste en el balance total de Inicio: el saldo positivo se muestra en verde más visible y el saldo cero en negro. Se conserva el rojo para saldos negativos.",
+  "latestVersion": "1.0.91",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.91/AgroGestion-v1.0.91.apk",
+  "notes": "Guanito da prioridad a las alertas importantes de la aplicación; el tiempo pasa a ser secundario y se puede cambiar con «Sorpréndeme». Incluye confirmación para sustituir alertas, botón para recuperarlas y una biblioteca ampliada de refranes, chistes y consejos del campo. También mejora el contraste del balance total en Inicio.",
   "forceUpdate": false
 }
