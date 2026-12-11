@@ -405,12 +405,12 @@
     "A ver, miarma: "
   ],
   "assets": {
-    "saludo": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Saludo.gif?v=1.0.92",
-    "mecanico": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Mecanico.gif?v=1.0.92",
-    "lluvia": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Lluvia.gif?v=1.0.92",
-    "calor": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Calor.gif?v=1.0.92",
-    "frio": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Frio.gif?v=1.0.92",
-    "cultivos": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Cultivos.gif?v=1.0.92",
-    "gestion": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Gestion.gif?v=1.0.92"
+    "saludo": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-v2/7e0094058eb5a7b42c1f758f8f1833be5b7a9514/remote-assets/guanito/Saludo.gif?v=1.0.92-crop-7e009405",
+    "mecanico": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-v2/7e0094058eb5a7b42c1f758f8f1833be5b7a9514/remote-assets/guanito/Mecanico.gif?v=1.0.92-crop-7e009405",
+    "lluvia": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-v2/7e0094058eb5a7b42c1f758f8f1833be5b7a9514/remote-assets/guanito/Lluvia.gif?v=1.0.92-crop-7e009405",
+    "calor": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-v2/7e0094058eb5a7b42c1f758f8f1833be5b7a9514/remote-assets/guanito/Calor.gif?v=1.0.92-crop-7e009405",
+    "frio": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-v2/7e0094058eb5a7b42c1f758f8f1833be5b7a9514/remote-assets/guanito/Frio.gif?v=1.0.92-crop-7e009405",
+    "cultivos": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-v2/7e0094058eb5a7b42c1f758f8f1833be5b7a9514/remote-assets/guanito/Cultivos.gif?v=1.0.92-crop-7e009405",
+    "gestion": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-v2/7e0094058eb5a7b42c1f758f8f1833be5b7a9514/remote-assets/guanito/Gestion.gif?v=1.0.92-crop-7e009405"
   }
 }
