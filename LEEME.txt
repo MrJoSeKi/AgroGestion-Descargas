@@ -1,7 +1,7 @@
-AgroGestión 1.0.96 (versión estable actual)
+AgroGestión 1.0.97 (versión estable actual)
 Identificador Android: es.agrogestion.app
 Tipo: compilación release firmada y publicada en GitHub Releases.
-Novedades: actualización global al deslizar hacia abajo, bloqueo del gesto dentro de formularios y menús emergentes, y nueva separación visual fija en Mis Fincas.
-Descarga directa: https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.96/AgroGestion-v1.0.96.apk
-SHA-256: 19362711cf2a63272efbe104edb94db0832b6368398b7ed1e1828d8cb5d90d41
+Novedades: título «Mis Fincas» en una sola línea y divisoria superior ajustada al estilo visual de la aplicación.
+Descarga directa: https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.97/AgroGestion-v1.0.97.apk
+SHA-256: 78475715e0761594fe28199d7ff8ed7e2cd94223df8fa84782b34c8b128552f5
 Web: https://mrjoseki.github.io/AgroGestion-Descargas/
