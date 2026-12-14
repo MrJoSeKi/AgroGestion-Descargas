@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.95",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.95/AgroGestion-v1.0.95.apk",
-  "notes": "Mejoras de Guanito, conservación de la pantalla de inicio original y mejoras visuales del balance total. Actualización de estabilidad.",
+  "latestVersion": "1.0.96",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.96/AgroGestion-v1.0.96.apk",
+  "notes": "Actualización global al deslizar hacia abajo, protección de formularios y menús y mejoras de separación en Mis Fincas.",
   "forceUpdate": false
 }
