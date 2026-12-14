@@ -416,5 +416,115 @@
     "Recuerda: ",
     "Ten en cuenta: ",
     "Como recomendación: "
-  ]
+  ],
+  "poseConfig": {
+    "enabled": true,
+    "avoidConsecutive": true,
+    "weights": {
+      "saludo": 25,
+      "cultivos": 20,
+      "gestion": 15,
+      "mecanico": 10,
+      "lluvia": 10,
+      "calor": 10,
+      "frio": 10
+    },
+    "contextKeywords": {
+      "mecanico": [
+        "tractor",
+        "maquinaria",
+        "motor",
+        "avería",
+        "mantenimiento",
+        "repuesto",
+        "recambio",
+        "filtro",
+        "aceite",
+        "neumático",
+        "aperos",
+        "hidráulico",
+        "frenos",
+        "batería",
+        "taller",
+        "latiguillo"
+      ],
+      "lluvia": [
+        "lluvia",
+        "llover",
+        "llovizna",
+        "precipitación",
+        "barro",
+        "charcos",
+        "tormenta",
+        "inundación"
+      ],
+      "calor": [
+        "calor",
+        "temperaturas altas",
+        "temperatura alta",
+        "golpe de calor",
+        "horas centrales",
+        "ola de calor",
+        "altas temperaturas",
+        "verano"
+      ],
+      "frio": [
+        "frío",
+        "helada",
+        "heladas",
+        "escarcha",
+        "temperaturas bajas",
+        "temperatura baja",
+        "hielo",
+        "mínima"
+      ],
+      "gestion": [
+        "almacén",
+        "stock",
+        "existencias",
+        "proveedor",
+        "compras",
+        "compra",
+        "factura",
+        "gastos",
+        "ingresos",
+        "cuentas",
+        "balance",
+        "presupuesto",
+        "registro",
+        "documentación",
+        "inventario",
+        "pedido",
+        "albarán",
+        "cobros",
+        "cobro"
+      ],
+      "cultivos": [
+        "cultivo",
+        "siembra",
+        "nascencia",
+        "semilla",
+        "cosecha",
+        "olivo",
+        "olivar",
+        "aceituna",
+        "parcela",
+        "finca",
+        "suelo",
+        "tempero",
+        "riego",
+        "plaga",
+        "malas hierbas",
+        "tratamiento",
+        "abonado",
+        "fertilizante",
+        "fitosanitario",
+        "poda",
+        "vegetación",
+        "campo",
+        "labor",
+        "sembrar"
+      ]
+    }
+  }
 }
