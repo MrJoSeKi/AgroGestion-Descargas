@@ -1,1 +1,1 @@
-a188826fa909969af7f67771569d54cfe811ca6dd9db7f5d4d35dede4ffc31b1  AgroGestion-v1.0.92.apk
+69a9815ce9945627ed5ddae8c1847732addf40b23ea218fa5cbda13a954a04d7  AgroGestion-v1.0.94.apk
