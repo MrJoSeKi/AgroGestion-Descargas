@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.96",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.96/AgroGestion-v1.0.96.apk",
-  "notes": "Actualización global al deslizar hacia abajo, protección de formularios y menús y mejoras de separación en Mis Fincas.",
+  "latestVersion": "1.0.97",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.97/AgroGestion-v1.0.97.apk",
+  "notes": "Título compacto «Mis Fincas» y divisoria superior ajustada al estilo visual de la aplicación.",
   "forceUpdate": false
 }
