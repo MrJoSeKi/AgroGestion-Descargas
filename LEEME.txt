@@ -1,6 +1,6 @@
-AgroGestión 1.0.90 (versión estable actual)
+AgroGestión 1.0.94 (versión estable actual)
 Identificador Android: es.agrogestion.app
 Tipo: compilación release firmada y verificada.
-Novedades: Guanito cambia de mensaje al volver a Inicio y permite pedir otro con «Sorpréndeme». Se mantienen las alertas importantes.
-Descarga: https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.90/AgroGestion-v1.0.90.apk
+Novedades: nueva pantalla de carga de Guanito con el GIF aprobado, imagen estática transparente de respaldo para los estados sin conexión y actualización deslizando hacia abajo conservando la sección activa.
+Descarga: https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.94/AgroGestion-v1.0.94.apk
 Comprobación: consulta SHA256SUMS.txt para verificar la integridad del APK.
