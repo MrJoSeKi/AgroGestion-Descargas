@@ -178,10 +178,10 @@
     "El tractor no habla, pero cuando empieza a hacer ruidos raros está pidiendo conversación… y mantenimiento.",
     "¿Cuál es el colmo de un agricultor? Que le planten una multa.",
     "Le preguntan a un tractor si está cansado y contesta: «No, pero voy echando humo».",
-    "—Quillo, ¿cómo va la faena? —Con arte, pero el barro no me deja ni aparcar.",
-    "—Miarma, ¿has terminao? —Ea, he terminao de empezar.",
+    "—¿Cómo va la jornada? —Bien, aunque el barro está complicando los accesos.",
+    "—¿Has terminado? —Casi; ya estoy preparando la siguiente tarea.",
     "El agricultor mira al cielo, mira la aplicación y llama al vecino: por si acaso, contrasta la previsión por tres sitios.",
-    "¿Por qué el olivo nunca se pierde? Porque está bien arraigao.",
+    "¿Por qué el olivo nunca se pierde? Porque siempre está bien enraizado.",
     "—¿Qué tal la campaña? —Muy bien, el tractor y yo ya somos familia numerosa: siempre hay algo que mantener.",
     "Mi tractor tiene tanta personalidad que cuando no quiere arrancar, no arranca ni con buenas palabras.",
     "—¿Tienes un minuto? —En el campo sí, pero se convierte en una hora si aparece una avería.",
@@ -196,7 +196,7 @@
     "El campo es el único sitio donde una vuelta rápida puede acabar en tres conversaciones y dos recados.",
     "—¿Qué es lo primero que haces al levantarte? —Mirar el tiempo. Lo segundo, negociar con la almohada.",
     "El agricultor pidió vacaciones y la cosechadora le dijo que no era buen momento.",
-    "—¿Tienes cobertura? —En el móvil poca, pero de faena voy sobrao.",
+    "—¿Tienes cobertura? —En el móvil poca, pero siempre encuentro cobertura vegetal.",
     "Mi apero tiene más ajustes que la radio del coche y todavía no hemos encontrado la emisora buena.",
     "—¿Por qué llevas botas nuevas? —Porque las viejas ya habían echado raíces.",
     "El tractor fue al taller y pidió una segunda opinión. La primera era demasiado cara.",
@@ -276,7 +276,7 @@
     "El olivo le dijo al tractor: «No me des tantas vueltas, que me mareo».",
     "—¿Por qué estás tan contento? —Porque he encontrado la herramienta que perdí ayer. —¿Y la de hoy? —No estropees el momento.",
     "Un agricultor entra en un bar y pide un café corto. El camarero pregunta: «¿Solo?» —«No, con leche y sin averías».",
-    "—Quillo, ¿cómo llevas el día? —Como el camino: con curvas, pero tirando pa'lante.",
+    "—¿Cómo llevas el día? —Con algunas curvas, pero avanzando.",
     "—¿Qué te falta para acabar? —Dos tornillos, una pieza y que el día tenga treinta horas.",
     "La lluvia llegó sin avisar. El tractor pidió que la próxima vez mandara ubicación.",
     "—¿Te has comprado un reloj inteligente? —No, uno que me recuerde cuándo parar a comer.",
@@ -387,11 +387,11 @@
     "El descanso también forma parte de una jornada segura y bien organizada."
   ],
   "friendlyGreetings": [
-    "¡Buenas, máquina! ¿Cómo va la faena?",
-    "¡Eeeh, qué pasa! ¿Cómo llevamos el campo?",
-    "¡Buenas, figura! ¿Todo marcha bien?",
-    "¡Hombre, qué alegría verte por aquí!",
-    "¡Vamos al lío! ¿Qué tenemos hoy entre manos?"
+    "¡Hola! ¿En qué puedo ayudarte hoy?",
+    "¡Buenos días! ¿Cómo va el trabajo en el campo?",
+    "¿Qué necesitas revisar hoy en tu explotación?",
+    "Me alegra verte. ¿Qué tarea tienes entre manos?",
+    "Vamos a organizar el trabajo de hoy."
   ],
   "morningTips": [
     "Y recuerda: el tempero manda; mira el suelo antes de decidir.",
@@ -399,10 +399,9 @@
     "Organiza la faena con cabeza y deja margen por si cambia el tiempo."
   ],
   "andalusianOpeners": [
-    "¡Ea, máquina! ",
-    "Quillo, una cosa: ",
-    "Con arte y con cabeza: ",
-    "A ver, miarma: "
+    "Recuerda: ",
+    "Ten en cuenta: ",
+    "Como recomendación: "
   ],
   "assets": {
     "saludo": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Saludo.webp?v=1.0.93-5ce51c25",
@@ -412,5 +411,10 @@
     "frio": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Frio.webp?v=1.0.93-5ce51c25",
     "cultivos": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Cultivos.webp?v=1.0.93-5ce51c25",
     "gestion": "https://raw.githubusercontent.com/MrJoSeKi/AgroGestion-Descargas/main/assets/guanito/Gestion.webp?v=1.0.93-5ce51c25"
-  }
+  },
+  "neutralOpeners": [
+    "Recuerda: ",
+    "Ten en cuenta: ",
+    "Como recomendación: "
+  ]
 }
