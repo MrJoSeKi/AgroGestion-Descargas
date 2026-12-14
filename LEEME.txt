@@ -1,7 +1,7 @@
-AgroGestión 1.0.98 (versión estable actual)
+AgroGestión 1.0.99 (versión estable actual)
 Identificador Android: es.agrogestion.app
 Tipo: compilación release firmada y publicada en GitHub Releases.
-Novedades: ajuste del espacio entre la cabecera de la aplicación y el botón Visor SIGPAC en Mis Fincas.
-Descarga directa: https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.98/AgroGestion-v1.0.98.apk
-SHA-256: 50539e4099fc6e3d8d34e8a8ea2129926d201e52a43f0bfc7bfa757513a84ce9
+Novedades: corregida la máscara fija de Mis Fincas para evitar que el contenido desplazable se vea entre la cabecera de la aplicación y la cabecera del apartado, manteniendo una pequeña separación.
+Descarga directa: https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.99/AgroGestion-v1.0.99.apk
+SHA-256: 3acd02f0a2fb055eb9abf2bd1f71c157e81b2e8c145d5de93e777bc1977fea18
 Web: https://mrjoseki.github.io/AgroGestion-Descargas/
