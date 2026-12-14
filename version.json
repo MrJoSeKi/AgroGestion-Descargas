@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.97",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.97/AgroGestion-v1.0.97.apk",
-  "notes": "Título compacto «Mis Fincas» y divisoria superior ajustada al estilo visual de la aplicación.",
+  "latestVersion": "1.0.98",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.98/AgroGestion-v1.0.98.apk",
+  "notes": "Ajuste del espacio entre la cabecera de la aplicación y el botón Visor SIGPAC en Mis Fincas.",
   "forceUpdate": false
 }
