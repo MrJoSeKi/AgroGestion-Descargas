@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.99",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.99/AgroGestion-v1.0.99.apk",
-  "notes": "Corregida la máscara fija de Mis Fincas para que no se vea el contenido desplazable entre las dos cabeceras, manteniendo una pequeña separación.",
+  "latestVersion": "1.1.0",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.0/AgroGestion-v1.1.0.apk",
+  "notes": "GUANITO incorpora un reparto de poses configurable remotamente, selección según el contexto y mayor variedad visual. La distribución de sus imágenes podrá ajustarse sin recompilar la aplicación.",
   "forceUpdate": false
 }
