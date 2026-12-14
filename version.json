@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.92",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.92/AgroGestion-v1.0.92.apk",
-  "notes": "Guanito carga refranes, chistes y consejos agrícolas desde un archivo remoto, sin necesitar una actualización de la aplicación para cambiar esos textos. Las animaciones se descargan bajo demanda y se guardan en el dispositivo para reducir el tamaño inicial de la APK. Se mantienen ilustraciones ligeras de respaldo para que Guanito siga apareciendo sin conexión.",
+  "latestVersion": "1.0.94",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.0.94/AgroGestion-v1.0.94.apk",
+  "notes": "Nueva pantalla de carga de Guanito con el GIF aprobado, imagen estática transparente de respaldo para los estados sin conexión y actualización deslizando hacia abajo conservando la sección activa. Mejoras y validaciones de estabilidad.",
   "forceUpdate": false
 }
