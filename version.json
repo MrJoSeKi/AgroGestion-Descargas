@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.1",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.1/AgroGestion-v1.1.1.apk",
-  "notes": "Nuevas categorías Semillas y plantas y Otros en Gestionar productos. Se amplían las labores de finca con Siembra, Plantación, Preparación del terreno y Mantenimiento del riego. Otra Labor permite añadir una descripción.",
+  "latestVersion": "1.1.2",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.2/AgroGestion-v1.1.2.apk",
+  "notes": "Nuevo apartado de Aperos y configuraciones, con fotografías y regulaciones por cultivo. Apuntar labor calcula la dosis por hectárea según la superficie tratada y el consumo registrado, con superficie editable.",
   "forceUpdate": false
 }
