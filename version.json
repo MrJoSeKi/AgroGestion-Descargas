@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.2",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.2/AgroGestion-v1.1.2.apk",
-  "notes": "Nuevo apartado de Aperos y configuraciones, con fotografías y regulaciones por cultivo. Apuntar labor calcula la dosis por hectárea según la superficie tratada y el consumo registrado, con superficie editable.",
+  "latestVersion": "1.1.3",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.3/AgroGestion-v1.1.3.apk",
+  "notes": "Configuraciones de aperos con campos de regulación específicos para cada tipo de máquina, cultivos y usos seleccionables, selectores corregidos y protección de formularios con cambios sin guardar. Incluye Cultivot en Recursos agrícolas.",
   "forceUpdate": false
 }
