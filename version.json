@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.7",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.7/AgroGestion-v1.1.7.apk",
-  "notes": "Nuevo botón de cámara con un pequeño distintivo + en las tarjetas y fichas de Flota y Aperos. Se mantienen los selectores y funciones de fotografía existentes.",
+  "latestVersion": "1.1.8",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.8/AgroGestion-v1.1.8.apk",
+  "notes": "Buscadores de Aperos y configuraciones con formato renovado y borrado rápido mediante X. Dentro de cada apero, el buscador filtra sus configuraciones. El botón de cámara distingue entre añadir y cambiar fotografía en Flota y Aperos.",
   "forceUpdate": false
 }
