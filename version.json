@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.8",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.8/AgroGestion-v1.1.8.apk",
-  "notes": "Buscadores de Aperos y configuraciones con formato renovado y borrado rápido mediante X. Dentro de cada apero, el buscador filtra sus configuraciones. El botón de cámara distingue entre añadir y cambiar fotografía en Flota y Aperos.",
+  "latestVersion": "1.1.9",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.9/AgroGestion-v1.1.9.apk",
+  "notes": "Buscadores renovados con una única X grande para borrar texto, buscador de configuraciones bajo su encabezado, tarjetas de Flota y Aperos más limpias con la gestión de fotos dentro de las fichas y menú simplificado a «Aperos».",
   "forceUpdate": false
 }
