@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.12",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.12/AgroGestion-v1.1.12.apk",
-  "notes": "Formularios dinámicos para 17 tipos de aperos, ajustes específicos según el sistema de trabajo, parámetros personalizados para cada máquina y detalle completo de las regulaciones en el historial de labores.",
+  "latestVersion": "1.1.13",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.13/AgroGestion-v1.1.13.apk",
+  "notes": "Dibujo y edición de parcelas personalizadas sobre el visor SIGPAC, cálculo de superficie dibujada y mejoras en la selección de configuraciones compatibles para labores.",
   "forceUpdate": false
 }
