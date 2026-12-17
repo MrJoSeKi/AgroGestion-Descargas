@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.10",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.10/AgroGestion-v1.1.10.apk",
-  "notes": "Buscadores restaurados en el resto de apartados; Aperos y Configuraciones conservan una única X grande. Se retiran los botones de imagen de las tarjetas generales y se mantienen dentro de las fichas. Se intercambia el peso tipográfico de modelo y matrícula en Flota.",
+  "latestVersion": "1.1.11",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.11/AgroGestion-v1.1.11.apk",
+  "notes": "Corrección del espacio y el recorte en los buscadores generales, restauración de la X nativa donde corresponde y una única X grande en los buscadores de Aperos y Configuraciones.",
   "forceUpdate": false
 }
