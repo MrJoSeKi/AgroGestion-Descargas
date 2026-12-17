@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.5",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.5/AgroGestion-v1.1.5.apk",
-  "notes": "Rediseño de Flota y Aperos, ficha completa de maquinaria, icono propio de cultivador, mejoras en fotografías compartidas, navegación Atrás y edición directa de máquinas.",
+  "latestVersion": "1.1.6",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.6/AgroGestion-v1.1.6.apk",
+  "notes": "Mejoras de Flota: edición desde la ficha de maquinaria y vista interior simplificada. Selector de imágenes corregido en los apartados compatibles al añadir y editar; se conserva sin cambios el selector de Flota.",
   "forceUpdate": false
 }
