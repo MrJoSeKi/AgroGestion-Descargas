@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.6",
-  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.6/AgroGestion-v1.1.6.apk",
-  "notes": "Mejoras de Flota: edición desde la ficha de maquinaria y vista interior simplificada. Selector de imágenes corregido en los apartados compatibles al añadir y editar; se conserva sin cambios el selector de Flota.",
+  "latestVersion": "1.1.7",
+  "downloadUrl": "https://github.com/MrJoSeKi/AgroGestion-v2/releases/download/v1.1.7/AgroGestion-v1.1.7.apk",
+  "notes": "Nuevo botón de cámara con un pequeño distintivo + en las tarjetas y fichas de Flota y Aperos. Se mantienen los selectores y funciones de fotografía existentes.",
   "forceUpdate": false
 }
